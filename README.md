@@ -56,7 +56,7 @@ This dashboard provides an overview of airline performance, including total flig
 
 This dashboard provides detailed insights into origin and destination airports, city-wise flight distribution, and airport-level flight counts.
 
-![Route and City Analysis](Route and City Analysis.jpg)
+![Route and City Analysis](Route_and_City_Analysis.jpg)
 
 ## 📊 Dataset Description
 

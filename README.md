@@ -44,6 +44,20 @@ The project uses interactive filters, KPI cards, charts, and airport-level table
 | `Route and City Analysis.jpg` | Airport and route analysis screenshot |
 | `Images/` | Image Icon and Logos |
 
+## Screenshots
+
+1. Indian Airlines Performance Dashboard
+
+This dashboard provides an overview of airline performance, including total flights, passenger capacity, revenue, estimated profit, customer ratings, and monthly passenger trends.
+
+![Dashboard](Dashboard.jpg)
+
+2. Airport, Route & City Analysis
+
+This dashboard provides detailed insights into origin and destination airports, city-wise flight distribution, and airport-level flight counts.
+
+![Route and City Analysis](Route and City Analysis.jpg)
+
 ## 📊 Dataset Description
 
 The Excel dataset contains two worksheets:
